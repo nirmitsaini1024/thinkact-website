@@ -8,7 +8,7 @@ export default function PrivacyPolicy() {
           Privacy Policy
         </h1>
         <p className="text-center text-gray-500 mt-5 font-medium">
-          Last updated: 10/1/2025
+          Last updated: 12/25/2026
         </p>
 
         <div className="mt-10 space-y-8">
@@ -23,6 +23,9 @@ export default function PrivacyPolicy() {
             <p className="text-gray-700 leading-relaxed">
               This Privacy Policy applies to all information collected through our software as a service, as well as any related services, sales, marketing, or events. Please read this Privacy Policy carefully as it will help you understand what we do with the information we collect.
             </p>
+            <p className="text-gray-700 leading-relaxed mt-4">
+              This Privacy Policy also covers ThesisWorks, a ThinkAct AI product. It applies to the ThinkAct AI / TAMI platform, the ThesisWorks web application, the ThesisWorks Android and iOS mobile applications, and the associated APIs and services that operate those products.
+            </p>
           </div>
 
           <div>
@@ -33,6 +36,7 @@ export default function PrivacyPolicy() {
             <ul className="list-disc pl-5 space-y-3 text-gray-700">
               <li><strong>"Personal Information"</strong> means any information that identifies, relates to, describes, or is capable of being associated with, or could reasonably be linked, directly or indirectly, with a particular consumer or household.</li>
               <li><strong>"Service or TAMI"</strong> refers to the ThinkAct AI software as a service platform.</li>
+              <li><strong>"ThesisWorks"</strong> refers to the ThesisWorks web application, the ThesisWorks Android and iOS mobile applications, and the associated APIs and services operated by ThinkAct AI.</li>
               <li><strong>"User," "you," and "your"</strong> refers to the individual or entity accessing or using the Service.</li>
               <li><strong>"Company"</strong> refers to ThinkAct AI.</li>
             </ul>
@@ -137,8 +141,51 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
+          <div>
+            <h2 className="text-2xl font-bold mb-5">12. THESISWORKS MOBILE APPLICATION – ADDITIONAL PRIVACY INFORMATION</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              This section provides additional information about ThesisWorks, including the ThesisWorks web application and the ThesisWorks Android and iOS mobile applications.
+            </p>
+
+            <h3 className="text-xl font-bold mb-3">Information Collected</h3>
+            <ul className="list-disc pl-5 space-y-3 text-gray-700 mb-4">
+              <li>Name, email address, and account or profile information</li>
+              <li>Authentication information processed through Auth0</li>
+              <li>User-generated content, including blog drafts, articles, topics, personas, and preferences</li>
+              <li>Uploaded files and documents, where applicable</li>
+              <li>Device information, operating system, IP address, and diagnostic logs, where collected</li>
+            </ul>
+
+            <h3 className="text-xl font-bold mb-3">How Information Is Used</h3>
+            <ul className="list-disc pl-5 space-y-3 text-gray-700 mb-4">
+              <li>User authentication and account management</li>
+              <li>Providing AI-assisted content creation</li>
+              <li>Managing editorial workflows, drafts, and published content</li>
+              <li>Saving user preferences and application data</li>
+              <li>Improving security, performance, and user experience</li>
+            </ul>
+
+            <h3 className="text-xl font-bold mb-3">Third-Party Services</h3>
+            <ul className="list-disc pl-5 space-y-3 text-gray-700 mb-4">
+              <li>Auth0 for authentication</li>
+              <li>Amazon Web Services S3 for file storage</li>
+              <li>AI and search providers used by ThesisWorks, including OpenRouter</li>
+              <li>Other service providers involved in application functionality</li>
+            </ul>
+
+            <h3 className="text-xl font-bold mb-3">Data Storage and Security</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              ThesisWorks uses access controls and reasonable security practices to protect stored information. No method of transmission or storage is completely secure.
+            </p>
+
+            <h3 className="text-xl font-bold mb-3">Account and Data Deletion</h3>
+            <p className="text-gray-700 leading-relaxed">
+              To request deletion of a ThesisWorks account and associated personal data, email <a href="mailto:privacy@thinkact.ai" className="text-blue-600 hover:underline">privacy@thinkact.ai</a>. We may retain certain information where required by law.
+            </p>
+          </div>
+
           <div className="mb-20">
-            <h2 className="text-2xl font-bold mb-5">12. CONTACT US</h2>
+            <h2 className="text-2xl font-bold mb-5">13. CONTACT US</h2>
             <p className="text-gray-700 leading-relaxed mb-4">
               If you have any questions about this Privacy Policy, please contact us at:
             </p>
