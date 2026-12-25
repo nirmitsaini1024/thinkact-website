@@ -178,9 +178,9 @@ export default function PrivacyPolicy() {
               ThesisWorks uses access controls and reasonable security practices to protect stored information. No method of transmission or storage is completely secure.
             </p>
 
-            <h3 className="text-xl font-bold mb-3">Account and Data Deletion</h3>
+            <h3 className="text-xl font-bold mb-3" id="account-deletion">Account and Data Deletion</h3>
             <p className="text-gray-700 leading-relaxed">
-              To request deletion of a ThesisWorks account and associated personal data, email <a href="mailto:privacy@thinkact.ai" className="text-blue-600 hover:underline">privacy@thinkact.ai</a>. We may retain certain information where required by law.
+              To request deletion of a ThesisWorks account and associated personal data, visit <a href="/delete-account" className="text-blue-600 hover:underline">https://www.thinkact.ai/delete-account</a> or email <a href="mailto:privacy@thinkact.ai" className="text-blue-600 hover:underline">privacy@thinkact.ai</a>. We may retain certain information where required by law.
             </p>
           </div>
 
